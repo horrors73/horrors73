@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="460" viewBox="0 0 420 460" role="img" aria-label="Fan art of Miles Morales">
+  <defs>
+    <radialGradient id="skin" cx="45%" cy="40%" r="70%"><stop offset="0" stop-color="#c98a62"/><stop offset="1" stop-color="#94593b"/></radialGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b211d"/><stop offset="1" stop-color="#110c0b"/></linearGradient>
+    <radialGradient id="iris"><stop offset="0" stop-color="#7a4a24"/><stop offset="1" stop-color="#2e1a0c"/></radialGradient>
+    <clipPath id="eyeL"><path d="M131 218 Q155 199 181 218 Q156 233 131 218Z"/></clipPath>
+    <clipPath id="eyeR"><path d="M239 218 Q265 199 289 218 Q264 233 239 218Z"/></clipPath>
+  </defs>
+  <style>
+    .lid{transform-box:fill-box;transform-origin:top;transform:scaleY(0);animation:blink 4.5s infinite}
+    @keyframes blink{0%,92%,100%{transform:scaleY(0)}95%{transform:scaleY(1)}}
+  </style>
+  <rect width="420" height="460" rx="20" fill="#0f172a"/>
+
+  <!-- shoulders and neck -->
+  <path d="M40 460 Q58 384 150 366 L210 390 L270 366 Q362 384 380 460Z" fill="#111318"/>
+  <path d="M170 318 L166 372 Q210 402 254 372 L250 318Z" fill="#9a5f40"/>
+  <path d="M170 330 Q210 372 250 330 L250 318 L170 318Z" fill="#7d4a31" opacity=".6"/>
+  <path d="M162 362 Q210 404 258 362 L270 366 Q210 434 150 366Z" fill="#111318" stroke="#e11d2e" stroke-width="3"/>
+  <g fill="none" stroke="#e11d2e" stroke-width="2" opacity=".85">
+    <path d="M210 428 L70 440 M210 428 L105 392 M210 428 L160 384 M210 428 L260 384 M210 428 L315 392 M210 428 L350 440 M210 428 L130 462 M210 428 L290 462"/>
+    <path d="M110 437 Q130 420 133 402 Q160 412 180 403 Q196 410 210 404 Q224 410 240 403 Q260 412 287 402 Q290 420 310 437"/>
+  </g>
+  <g transform="translate(210 430) scale(.76) translate(-210 -434)" fill="#e11d2e" stroke="#e11d2e" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="210" cy="420" rx="7" ry="8"/><ellipse cx="210" cy="438" rx="9" ry="13"/>
+    <path fill="none" d="M204 424 L186 414 L180 394 M216 424 L234 414 L240 394 M203 430 L178 427 L166 412 M217 430 L242 427 L254 412 M203 438 L180 444 L170 460 M217 438 L240 444 L250 460 M205 446 L194 456 L192 466 M215 446 L226 456 L228 466"/>
+  </g>
+
+  <!-- ears -->
+  <path d="M110 208 Q82 200 87 232 Q92 268 118 266Z" fill="#a96b47"/>
+  <path d="M310 208 Q338 200 333 232 Q328 268 302 266Z" fill="#a96b47"/>
+  <path d="M106 220 Q93 222 99 242 Q103 252 111 250 M314 220 Q327 222 321 242 Q317 252 309 250" fill="none" stroke="#7d4a31" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- head -->
+  <path d="M108 190 Q108 92 210 92 Q312 92 312 190 Q314 262 288 308 Q255 360 210 364 Q165 360 132 308 Q106 262 108 190Z" fill="url(#skin)"/>
+
+  <!-- hair -->
+  <path d="M108 208 Q100 130 140 112 L280 112 Q320 130 312 208 Q304 176 292 150 Q250 132 210 136 Q170 132 128 150 Q116 176 108 208Z" fill="#1a1210" opacity=".62"/>
+  <g fill="url(#hair)">
+    <circle cx="140" cy="118" r="25"/><circle cx="160" cy="90" r="28"/><circle cx="192" cy="70" r="30"/><circle cx="228" cy="68" r="31"/><circle cx="260" cy="86" r="29"/><circle cx="282" cy="116" r="25"/>
+    <circle cx="176" cy="112" r="28"/><circle cx="214" cy="104" r="32"/><circle cx="250" cy="114" r="27"/><circle cx="150" cy="132" r="14"/><circle cx="272" cy="134" r="14"/>
+  </g>
+  <path d="M143 108 q10 -14 22 -4 M170 80 q12 -14 25 -2 M208 62 q14 -10 25 4 M245 78 q16 -6 20 12 M188 108 q10 -15 25 -4 M228 100 q14 -9 22 7 M160 128 q8 -12 19 -4 M252 126 q11 -9 19 4 M201 132 q8 -11 20 -2" fill="none" stroke="#54423a" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- brows -->
+  <path d="M126 197 Q150 179 185 192 L183 199 Q152 191 128 202Z M294 197 Q270 179 235 192 L237 199 Q268 191 292 202Z" fill="#1c1310"/>
+
+  <!-- eyes -->
+  <path d="M131 218 Q155 199 181 218 Q156 233 131 218Z M239 218 Q265 199 289 218 Q264 233 239 218Z" fill="#f4eee9"/>
+  <g clip-path="url(#eyeL)"><circle cx="157" cy="217" r="12" fill="url(#iris)"/><circle cx="157" cy="217" r="5.5" fill="#0b0605"/><circle cx="161" cy="212" r="3" fill="#fff"/><rect class="lid" x="128" y="198" width="56" height="36" fill="#a96b47"/></g>
+  <g clip-path="url(#eyeR)"><circle cx="263" cy="217" r="12" fill="url(#iris)"/><circle cx="263" cy="217" r="5.5" fill="#0b0605"/><circle cx="267" cy="212" r="3" fill="#fff"/><rect class="lid" x="236" y="198" width="56" height="36" fill="#a96b47"/></g>
+  <path d="M130 218 Q155 197 182 218 M238 218 Q265 197 290 218" fill="none" stroke="#1c1310" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M137 207 Q156 195 177 207 M243 207 Q264 195 283 207 M138 227 Q156 236 174 227 M246 227 Q264 236 282 227" fill="none" stroke="#7d4a31" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- nose -->
+  <path d="M200 214 Q198 248 188 264 Q186 276 199 275 Q210 284 221 275 Q234 276 232 264" fill="none" stroke="#7d4a31" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="198" cy="273" rx="5" ry="2.5" fill="#5d3422"/><ellipse cx="222" cy="273" rx="5" ry="2.5" fill="#5d3422"/>
+  <path d="M212 222 Q214 248 214 262" fill="none" stroke="#dca67f" stroke-width="5" stroke-linecap="round" opacity=".6"/>
+
+  <!-- mouth -->
+  <path d="M174 307 Q194 297 210 303 Q226 297 246 307 Q228 309 210 310 Q192 309 174 307Z" fill="#7c3b34"/>
+  <path d="M174 307 Q192 311 210 311 Q228 311 246 307 Q233 328 210 328 Q187 328 174 307Z" fill="#9d5048"/>
+  <path d="M172 305 Q190 312 210 310 Q232 312 248 303" fill="none" stroke="#4e211d" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M192 321 Q210 326 228 321" fill="none" stroke="#c4786d" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+  <path d="M196 342 Q210 347 224 342" fill="none" stroke="#7d4a31" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+</svg>
